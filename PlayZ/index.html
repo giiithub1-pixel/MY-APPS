@@ -61,7 +61,8 @@
             <div id="errorText" class="error-msg">Incorrect PIN! Please try again.</div>
         </div>
         <button class="btn btn-primary" onclick="verifyPassword()">Unlock App</button>
-        <button class="btn btn-secondary" onclick="getPassword()">Get Today's Password</button>
+        <a id="getPassLink" class="btn btn-secondary" style="display:block; text-decoration:none;" href="https://giiithub1-pixel.github.io/MY-APPS/sktech/password.html" ontouchstart="updatePassLink()" onclick="updatePassLink()">Get Today's Password</a>
+        
     </div>
 
     <script>
@@ -93,11 +94,12 @@
             }
         }
 
-        function getPassword() {
+                function updatePassLink() {
             const todayToken = getDailyToken();
-            // CHANGE THIS TO YOUR ACTUAL WEBSITE URL
-            window.location.href = "https://giiithub1-pixel.github.io/MY-APPS/sktech/password.html?token=" + todayToken;
+            document.getElementById("getPassLink").href = "https://giiithub1-pixel.github.io/MY-APPS/sktech/password.html?token=" + todayToken;
         }
+        updatePassLink();
+
     </script>
 </body>
 </html>
