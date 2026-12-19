@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "type": "card",
+  "text": "New Update Available!",
+  "subtext": "Join WhatsApp for daily links & alerts",
+  "btn_text": "JOIN",
+  "bg_start": "#16213e",
+  "bg_end": "#0f3460",
+  "url": "https://whatsapp.com/channel/0029VbEBto6LI8Yg3qceLw14"
+}
