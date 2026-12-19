@@ -1,6 +1,6 @@
 const banners = [
   {
-    enabled: false,
+    enabled: true,
     type: "text",
     text: "📢 Today's episodes are live!"
   },
@@ -11,14 +11,14 @@ const banners = [
     text: "Tap to join WhatsApp!"
   },
   {
-    enabled: false,
+    enabled: true,
     type: "card",
     text: "New Update Available!",
     btn_text: "JOIN"
   }
 ];
 
-// Make it True and false to Hide and Show
+// Display only the first enabled banner
 const banner = banners.find(item => item.enabled);
 
 if (banner) {
